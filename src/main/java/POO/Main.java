@@ -7,7 +7,7 @@ public class Main {
         f.setNome("Vini");
         f.setIdade(23);
         f.setSexo('M');
-        f.setCpf("121.683.872-33");
+        f.setCpf("000.000.000-00");
         f.setCargo("Arquiteto de Software");
         f.setSalario(25.000);
 
